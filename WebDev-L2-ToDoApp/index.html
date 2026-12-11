@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Task Manager | To-Do App</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="app-container">
+
+        <!-- HEADER -->
+        <header class="app-header">
+            <div class="header-icon">✓</div>
+
+            <div>
+                <p class="top-label">STAY ORGANIZED</p>
+                <h1>My Tasks</h1>
+                <p class="header-description">
+                    Plan your day, one task at a time.
+                </p>
+            </div>
+        </header>
+
+
+        <!-- ADD TASK -->
+        <section class="add-task-section">
+            <form id="taskForm">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What do you need to do?"
+                    maxlength="120"
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit" class="add-btn">
+                    <span>+</span> Add Task
+                </button>
+            </form>
+        </section>
+
+
+        <!-- TASK SUMMARY -->
+        <section class="summary">
+            <div class="summary-card pending-summary">
+                <span class="summary-icon">◷</span>
+                <div>
+                    <h2 id="pendingSummary">0</h2>
+                    <p>Pending Tasks</p>
+                </div>
+            </div>
+
+            <div class="summary-card completed-summary">
+                <span class="summary-icon">✓</span>
+                <div>
+                    <h2 id="completedSummary">0</h2>
+                    <p>Completed Tasks</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- TASK LISTS -->
+        <section class="task-sections">
+
+            <!-- PENDING TASKS -->
+            <div class="task-section">
+                <div class="section-title">
+                    <div>
+                        <span class="section-dot pending-dot"></span>
+                        <h2>Pending Tasks</h2>
+                    </div>
+
+                    <span class="task-count" id="pendingCount">0 pending</span>
+                </div>
+
+                <div class="task-list" id="pendingList"></div>
+            </div>
+
+
+            <!-- COMPLETED TASKS -->
+            <div class="task-section">
+                <div class="section-title">
+                    <div>
+                        <span class="section-dot completed-dot"></span>
+                        <h2>Completed Tasks</h2>
+                    </div>
+
+                    <span class="task-count" id="completedCount">0 completed</span>
+                </div>
+
+                <div class="task-list" id="completedList"></div>
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="app-footer">
+            <p>Small steps every day lead to big results.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

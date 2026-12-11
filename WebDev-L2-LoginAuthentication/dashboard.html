@@ -1,0 +1,392 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | AuthSystem</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="dashboard-page" data-page="dashboard">
+
+    <!-- Navbar -->
+    <header class="dashboard-header">
+
+        <a href="#home" class="dashboard-logo">
+            <i class="fa-solid fa-shield-halved"></i>
+            <span>AuthSystem</span>
+        </a>
+
+        <nav class="dashboard-nav">
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="nav-user-area">
+
+            <div class="nav-user">
+
+                <div class="nav-avatar" id="navAvatar">U</div>
+
+                <div class="nav-user-details">
+                    <span class="nav-user-label">Logged in as</span>
+                    <strong id="navUserName">User</strong>
+                </div>
+
+            </div>
+
+            <button class="logout-btn" id="logoutBtn">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="dashboard-hero" id="home">
+
+            <div class="hero-content">
+
+                <span class="hero-label">
+                    <i class="fa-solid fa-circle-check"></i>
+                    LOGIN SUCCESSFUL
+                </span>
+
+                <h1>
+                    Welcome back,<br>
+                    <span id="userName">User</span>!
+                </h1>
+
+                <p>
+                    You're successfully logged in to your account.
+                    Explore your dashboard and manage your account easily.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#features" class="hero-btn primary-btn">
+                        Explore Dashboard
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a href="#about" class="hero-btn secondary-btn">
+                        Learn More
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-visual">
+
+                <div class="hero-circle">
+                    <i class="fa-solid fa-user-shield"></i>
+                </div>
+
+                <div class="floating-card floating-card-one">
+                    <i class="fa-solid fa-lock"></i>
+                    <span>Account Protected</span>
+                </div>
+
+                <div class="floating-card floating-card-two">
+                    <i class="fa-solid fa-check"></i>
+                    <span>Login Verified</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Account Overview -->
+        <section class="overview-section">
+
+            <div class="section-heading">
+
+                <span class="section-tag">YOUR ACCOUNT</span>
+
+                <h2>Account Overview</h2>
+
+                <p>
+                    Here is a quick look at your account information.
+                </p>
+
+            </div>
+
+
+            <div class="overview-grid">
+
+                <!-- Account Status -->
+                <div class="overview-card">
+
+                    <div class="overview-icon purple-icon">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <div>
+                        <span>Account Status</span>
+                        <h3>Active</h3>
+                    </div>
+
+                    <i class="fa-solid fa-circle-check status-check"></i>
+
+                </div>
+
+
+                <!-- Username -->
+                <div class="overview-card">
+
+                    <div class="overview-icon blue-icon">
+                        <i class="fa-solid fa-id-card"></i>
+                    </div>
+
+                    <div>
+                        <span>Username</span>
+                        <h3 id="userEmail">Not available</h3>
+                    </div>
+
+                </div>
+
+
+                <!-- Security -->
+                <div class="overview-card">
+
+                    <div class="overview-icon green-icon">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+
+                    <div>
+                        <span>Security</span>
+                        <h3>Protected</h3>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Features Section -->
+        <section class="features-section" id="features">
+
+            <div class="section-heading">
+
+                <span class="section-tag">EXPLORE</span>
+
+                <h2>Your Dashboard</h2>
+
+                <p>
+                    Discover the features available in your account.
+                </p>
+
+            </div>
+
+
+            <div class="feature-grid">
+
+                <!-- Profile -->
+                <article class="feature-card">
+
+                    <div class="feature-icon feature-purple">
+                        <i class="fa-solid fa-id-card"></i>
+                    </div>
+
+                    <h3>My Profile</h3>
+
+                    <p>
+                        View your registered username and account information.
+                    </p>
+
+                    <button class="feature-action" id="profileBtn">
+                        View Profile
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </article>
+
+
+                <!-- Security -->
+                <article class="feature-card">
+
+                    <div class="feature-icon feature-blue">
+                        <i class="fa-solid fa-user-lock"></i>
+                    </div>
+
+                    <h3>Account Security</h3>
+
+                    <p>
+                        Your account is protected behind a login session.
+                    </p>
+
+                    <button class="feature-action" id="securityBtn">
+                        Check Security
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </article>
+
+
+                <!-- About -->
+                <article class="feature-card">
+
+                    <div class="feature-icon feature-green">
+                        <i class="fa-solid fa-circle-info"></i>
+                    </div>
+
+                    <h3>About This System</h3>
+
+                    <p>
+                        Learn how this authentication system works.
+                    </p>
+
+                    <a href="#about" class="feature-action">
+                        Learn More
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+
+            <div class="about-icon">
+                <i class="fa-solid fa-shield-halved"></i>
+            </div>
+
+
+            <div class="about-content">
+
+                <span class="section-tag">ABOUT AUTHSYSTEM</span>
+
+                <h2>Simple. Secure. Reliable.</h2>
+
+                <p>
+                    AuthSystem is a basic authentication project that demonstrates
+                    how users can register, log in, and access a protected dashboard.
+                    It includes form validation, duplicate account checking,
+                    password hashing, and login session management.
+                </p>
+
+
+                <div class="about-points">
+
+                    <span>
+                        <i class="fa-solid fa-check-circle"></i>
+                        User Registration
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-check-circle"></i>
+                        Login Validation
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-check-circle"></i>
+                        Protected Dashboard
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-check-circle"></i>
+                        Logout Functionality
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="dashboard-footer">
+
+        <p>
+            © 2026 AuthSystem. Built with HTML, CSS & JavaScript.
+        </p>
+
+        <a href="#home">Back to top ↑</a>
+
+    </footer>
+
+
+    <!-- Authentication JavaScript -->
+    <script src="auth.js"></script>
+
+
+    <!-- Dashboard Interactive JavaScript -->
+    <script>
+
+        // Get logged-in username from sessionStorage
+        const loggedInUser = sessionStorage.getItem("loggedInUser");
+
+        // Protect dashboard
+        if (!loggedInUser) {
+
+            window.location.replace("login.html");
+
+        } else {
+
+            // Display exact username used during login
+            document.getElementById("userName").textContent = loggedInUser;
+
+            document.getElementById("navUserName").textContent = loggedInUser;
+
+            // Display first letter in profile avatar
+            document.getElementById("navAvatar").textContent =
+                loggedInUser.charAt(0).toUpperCase();
+
+            // Display username in account overview
+            document.getElementById("userEmail").textContent = loggedInUser;
+
+        }
+
+
+        // Profile Button
+        document.getElementById("profileBtn").addEventListener("click", function () {
+
+            alert(
+                "YOUR PROFILE\n\n" +
+                "Username: " + loggedInUser
+            );
+
+        });
+
+
+        // Security Button
+        document.getElementById("securityBtn").addEventListener("click", function () {
+
+            alert(
+                "ACCOUNT SECURITY\n\n" +
+                "Your account is currently protected by an active login session."
+            );
+
+        });
+
+    </script>
+
+</body>
+</html>
